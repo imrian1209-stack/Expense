@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense AI Companion</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-gradient"></div>
+
+    <main class="app">
+      <div class="phone-shell">
+        <header class="top-bar">
+          <div class="status">
+            <span class="status-dot"></span>
+            <span>Today</span>
+          </div>
+          <div class="profile">
+            <span class="greeting">Hi, Alex</span>
+            <img
+              src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=facearea&w=64&h=64&q=80"
+              alt="Profile"
+            />
+          </div>
+        </header>
+
+        <section class="summary-card">
+          <div class="summary-header">
+            <div>
+              <p class="label">Total Spent Today</p>
+              <h1>$182.45</h1>
+            </div>
+            <div class="summary-icon">💳</div>
+          </div>
+          <div class="summary-footer">
+            <span class="trend positive">▲ 12% vs. yesterday</span>
+            <span class="time">Updated 10m ago</span>
+          </div>
+        </section>
+
+        <section class="categories">
+          <h2>Spending Categories</h2>
+          <div class="category-grid">
+            <article class="category-card">
+              <div class="icon food">🍱</div>
+              <div class="details">
+                <p>Food &amp; Dining</p>
+                <span>$64.20</span>
+              </div>
+              <div class="progress">
+                <div class="bar" style="width: 68%"></div>
+              </div>
+            </article>
+            <article class="category-card">
+              <div class="icon transport">🚌</div>
+              <div class="details">
+                <p>Transport</p>
+                <span>$28.90</span>
+              </div>
+              <div class="progress">
+                <div class="bar" style="width: 45%"></div>
+              </div>
+            </article>
+            <article class="category-card">
+              <div class="icon shopping">🛍️</div>
+              <div class="details">
+                <p>Shopping</p>
+                <span>$52.30</span>
+              </div>
+              <div class="progress">
+                <div class="bar" style="width: 55%"></div>
+              </div>
+            </article>
+            <article class="category-card">
+              <div class="icon wellness">💆</div>
+              <div class="details">
+                <p>Wellness</p>
+                <span>$24.00</span>
+              </div>
+              <div class="progress">
+                <div class="bar" style="width: 32%"></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="charts">
+          <div class="chart-card">
+            <div class="chart-header">
+              <h2>Daily Spending</h2>
+              <span class="tag">This Week</span>
+            </div>
+            <div class="chart-bars">
+              <div class="bar-item">
+                <span class="bar" style="height: 36%"></span>
+                <span class="day">Mon</span>
+              </div>
+              <div class="bar-item">
+                <span class="bar" style="height: 54%"></span>
+                <span class="day">Tue</span>
+              </div>
+              <div class="bar-item active">
+                <span class="bar" style="height: 78%"></span>
+                <span class="day">Wed</span>
+              </div>
+              <div class="bar-item">
+                <span class="bar" style="height: 42%"></span>
+                <span class="day">Thu</span>
+              </div>
+              <div class="bar-item">
+                <span class="bar" style="height: 63%"></span>
+                <span class="day">Fri</span>
+              </div>
+            </div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-header">
+              <h2>Category Split</h2>
+              <span class="tag green">Today</span>
+            </div>
+            <div class="pie">
+              <div class="slice food" style="--value: 40%"></div>
+              <div class="slice shopping" style="--value: 30%"></div>
+              <div class="slice transport" style="--value: 20%"></div>
+              <div class="slice wellness" style="--value: 10%"></div>
+              <div class="pie-center">
+                <p>Total</p>
+                <strong>$182</strong>
+              </div>
+            </div>
+            <ul class="legend">
+              <li><span class="dot food"></span>Food 40%</li>
+              <li><span class="dot shopping"></span>Shopping 30%</li>
+              <li><span class="dot transport"></span>Transport 20%</li>
+              <li><span class="dot wellness"></span>Wellness 10%</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="chat">
+          <div class="chat-header">
+            <div class="ai">
+              <div class="avatar">🤖</div>
+              <div>
+                <p class="title">Expense AI</p>
+                <span class="subtitle">Your smart assistant</span>
+              </div>
+            </div>
+            <button class="scan-btn">Scan Receipt</button>
+          </div>
+          <div class="chat-body">
+            <div class="message ai">
+              <p>
+                Hi Alex! I noticed a new receipt from Fresh Mart. Would you like me to
+                extract the items and update today's total?
+              </p>
+              <span class="time">10:24 AM</span>
+            </div>
+            <div class="message user">
+              <p>
+                Yes, please add it to today's expenses and categorize accordingly.
+              </p>
+              <span class="time">10:25 AM</span>
+            </div>
+            <div class="message ai">
+              <p>
+                All set! I categorized $32.50 under Food &amp; Dining. Your new total is
+                $182.45.
+              </p>
+              <span class="time">10:26 AM</span>
+            </div>
+          </div>
+          <div class="chat-input">
+            <input type="text" placeholder="Type an expense or ask Expense AI" />
+            <button type="button" class="send">Send</button>
+          </div>
+        </section>
+
+        <button class="floating-scan">
+          <span>📷</span>
+          Scan Receipt
+        </button>
+      </div>
+    </main>
+  </body>
+</html>
