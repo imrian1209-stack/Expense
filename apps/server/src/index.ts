@@ -1,6 +1,7 @@
 import express, { Request, Response, Express } from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
+import receiptsRouter from './routes/receipts';
 
 dotenv.config();
 
@@ -17,6 +18,9 @@ app.get('/', (_req: Request, res: Response) => {
 app.get('/api/health', (_req: Request, res: Response) => {
   res.json({ status: 'healthy', timestamp: new Date().toISOString() });
 });
+
+// Receipt routes
+app.use('/api/receipts', receiptsRouter);
 
 app.listen(PORT, () => {
   console.info(`Server is running on http://localhost:${PORT}`);
